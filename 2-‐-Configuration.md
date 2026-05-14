@@ -1,4 +1,4 @@
-# Configuration: config.yml
+# config.yml
 
 Services, icons, language and other settings are set in a single `config.yml` file.
 
