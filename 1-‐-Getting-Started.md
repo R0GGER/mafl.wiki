@@ -90,6 +90,5 @@ docker compose pull && docker compose up -d
 ## Next steps
 
 - [Configuration](https://github.com/R0GGER/mafl/wiki/2-%E2%80%90-Configuration) - Layout, styles, background, tabs, search and more.
-- [Icons](#) - All supported icon types (Iconify, emoji, URL, local, favicon).
-- [Tags](#) - Add tags to your services.
-- [Favicons](#) - Automatic favicon fetching via API.
+- [Icons](https://github.com/R0GGER/mafl/wiki/3-%E2%80%90-Icons) - All supported icon types (Iconify, emoji, URL, local, favicon).
+- [Tags](https://github.com/R0GGER/mafl/wiki/4-%E2%80%90-Tags) - Add tags to your services.
